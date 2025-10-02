@@ -65,7 +65,12 @@ export default function App() {
       {/* Repo Link Section */}
       <div className="w-full max-w-4xl text-center">
         <p className="mb-2 text-gray-600">Check out the full project repository:</p>
-        
+        <a
+          href="https://github.com/Mugwena14/energy-dashboard" 
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block bg-blue-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-blue-700 transition"
+        >
           View Repository
         </a>
       </div>
